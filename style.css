@@ -1,0 +1,15 @@
+ @import "tailwindcss";
+
+*{
+    max-width: 1920px;
+
+    
+}
+.space{
+    max-width: 1170px;
+    margin:70px auto;
+}
+.eb-gara{
+  font-family: "EB Garamond", serif;
+  font-optical-sizing: auto;
+}
